@@ -1484,6 +1484,7 @@ opentor.org
 opentracker.acgnx.com
 opentracker.acgnx.se
 opentracker.io
+opentracker.xyz
 opentrackr.org
 opentrust.net
 opera.com
@@ -1930,7 +1931,6 @@ tracker.netmap.top
 tracker.nighthawk.pw
 tracker.open-internet.nl
 tracker.openbittorrent.com
-tracker.opentrackr.org
 tracker.picotorrent.one
 tracker.pirateparty.gr
 tracker.plx.im
@@ -2210,6 +2210,7 @@ z6e.com
 zcloud.world
 zctnet.top
 zeekrline.com
+zer0day.ch
 zhaiad.com
 zhangleglobal.com
 zhewx.com
