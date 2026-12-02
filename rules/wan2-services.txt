@@ -12773,6 +12773,7 @@ apple-store.cn
 apple-store.net
 apple-store.wang
 apple-studies.com
+apple-support.akadns.net
 apple-tv-plus-press.apple.com
 apple-usa.net
 apple-watch.com.ru
@@ -12805,6 +12806,7 @@ apple.com.cn
 apple.com.co
 apple.com.de
 apple.com.do
+apple.com.edgekey.net
 apple.com.gr
 apple.com.gy
 apple.com.jm
@@ -21131,6 +21133,7 @@ cdmhwh.com
 cdmjwater.com
 cdms-china.com
 cdn-apple.com
+cdn-apple.com.akadns.net
 cdn-build.com
 cdn-build.net
 cdn-cba.com
@@ -26659,7 +26662,6 @@ cone-x.com
 conele.com
 conergas.net
 conew.com
-configuration-lb.ls-apple.com.akadns.net
 configuration.apple.com
 configuration.apple.com.akadns.net
 configuration.ls.apple.com
@@ -54687,7 +54689,9 @@ icloud-power.com
 icloud-sandbox.com
 icloud.ch
 icloud.com
+icloud.com.akadns.net
 icloud.com.cn
+icloud.com.edgekey.net
 icloud.de
 icloud.ee
 icloud.fi
@@ -68197,6 +68201,7 @@ lrscloud3.com
 lrt-tech.com
 lrts.me
 lrvin.com
+ls-apple.com.akadns.net
 ls-doll.com
 ls-gb.com
 ls-hospital.com
@@ -78252,6 +78257,7 @@ orientzj.com
 orientzr.com
 orifound.com
 origin-a.akamaihd.net
+origin-apple.com.akadns.net
 origin.com
 origin.tv
 originalhulu.com
@@ -107431,7 +107437,6 @@ wwtbam.com
 www-666789.com
 www-76244.com
 www-bestbuystores.com
-www-cdn.icloud.com.akadns.net
 www-facebook.com
 www-google-analytics.l.google.com
 www-googletagmanager.l.google.com
