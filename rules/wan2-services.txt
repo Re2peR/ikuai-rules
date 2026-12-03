@@ -10476,6 +10476,7 @@ ai-yuanjing.com
 ai.cc
 ai.dev
 ai.google.dev
+ai.meta.com
 ai.run
 ai.studio
 ai012.com
@@ -10577,6 +10578,7 @@ aidc.com.tw
 aidcgroup.net
 aidcstore.net
 aideep.com
+aidemos.meta.com
 aidenleong.com
 aidianji.net
 aidiao.com
@@ -67544,6 +67546,7 @@ lkyljt.com
 lkyou.com
 ll-hao123.com
 ll1024.com
+llama.com
 llang.net
 llaoyou.com
 llbzy.com
@@ -86117,6 +86120,7 @@ ruvar.com
 ruwen5.org
 ruxiaoyi.com
 ruyi.ai
+ruyi.cn
 ruyig.com
 ruyigou.com
 ruyile.com
@@ -86547,6 +86551,7 @@ sanguocard.com
 sanguoh5.com
 sanguohero.com
 sanguoq.com
+sanguosha.cn
 sanguosha.com
 sanguows.com
 sanguowudi.com
@@ -102388,6 +102393,7 @@ viayoo.com
 viber.co
 viber.com
 viber.me
+vibes.ai
 vibrou.com
 vibunion.com
 vic18.com
