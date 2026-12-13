@@ -10552,6 +10552,8 @@ aichunjing.com
 aiclicash.com
 aicloud.com
 aicoauto.com
+aicode.clients.google.com
+aicode.clients6.google.com
 aicode.googleapis.com
 aicoinstorge.com
 aiconn.com
@@ -11655,7 +11657,9 @@ alizila.com
 alizzy.com
 aljazeera.com
 aljazeera.net
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 alkasir.com
 alkpharm.com
@@ -12271,7 +12275,9 @@ anticheatexpert.com
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 antiquelearn.com
 antiwave.net
 antiy.com
@@ -83991,6 +83997,7 @@ qweather.net
 qweatherapi.com
 qwebapp.com
 qwen.ai
+qwen.com
 qwenlm.ai
 qwerdns.com
 qwerhost.com
@@ -104316,6 +104323,7 @@ webankwyd.com
 webappfieldguide.com
 webarcx.com
 webcamx666.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 webetter-ad.com
 webfalse.com
