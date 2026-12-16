@@ -32512,6 +32512,7 @@ doublearrow.net
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
+doubleclick.ne.jp
 doubleclick.net
 doublecoinholdings.com
 doubleeagle-group.com
@@ -101323,6 +101324,7 @@ under-5.shop
 underfill.cc
 underlords.com
 underwoodammo.com
+undetectable.ai
 uneed.com
 uneedx.com
 unext-info.jp
@@ -115341,6 +115343,7 @@ youtoupiao.com
 youtrans.net
 youtu.be
 youtu.com
+youtube-3rd-party.com
 youtube-dubbing.com
 youtube-nocookie.com
 youtube-ui.l.google.com
