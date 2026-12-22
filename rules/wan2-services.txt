@@ -13244,6 +13244,7 @@ arbays.com
 arc-uds.com
 arcadesos.com
 arcaea.cn
+arcane.com
 arcas-da.com
 arcdmi.com
 archaeuscapital.com
@@ -14951,6 +14952,7 @@ bandcevent.com
 bandcoder.com
 bandeyu.com
 bandianli.com
+bandletale.com
 bandoristation.com
 bandpage.com
 bandvr.com
@@ -26635,6 +26637,7 @@ compal.com
 companydns.com
 comparitech.com
 compassedu.hk
+competetft.com
 compevt.com
 compgoo.com
 compileheart.com
@@ -35229,6 +35232,7 @@ emcbj.com
 emcdir.com
 emcsosin.com
 emdoor.com
+emea-competitiveops.com
 emea.cdnetworks.com
 emed.cc
 emeiju.com
@@ -49464,6 +49468,7 @@ hexiny.com
 hexinyu.com
 hexmeet.com
 hexsen.com
+hextechmayhem.com
 hextower.com
 hexun.com
 hexun.com.tw
@@ -63720,6 +63725,7 @@ klicen.com
 klik.me
 klinecharts.com
 kling-ai.com
+kling.ai
 klingai.com
 klinlee.com
 klisedu.com
@@ -80366,6 +80372,8 @@ playorcas.com
 playoverwatch.com
 playparagon.com
 playpcesor.com
+playriftbound.com
+playruneterra.com
 playshow.io
 playshowtv.com
 playstation.com
@@ -84641,6 +84649,7 @@ rd351.com
 rdacs.com
 rdadiy.com
 rdamicro.com
+rdatasrv.net
 rdbuy.com
 rdcnzz.com
 rdcolg.net
@@ -85142,6 +85151,7 @@ rgaxobcs.com
 rgble.com
 rgezppvk.com
 rgkjyp.com
+rgmerch.io
 rgoo.com
 rgpub.io
 rgrcb.com
@@ -85254,19 +85264,26 @@ rioalc.com
 riogene.com
 riolu.lol
 riot-games.com
+riot-store.co.kr
 riot.com
 riot.im
 riot.net
+riotcdn.com
 riotcdn.net
+riotesports.com
+riotesportsdata.com
 riotforgegames.com
 riotgames.co.kr
 riotgames.com
 riotgames.info
+riotgames.io
 riotgames.jp
 riotgames.net
 riotgames.tv
+riotgamespatcher-a.akamaihd.net
 riotpin.com
 riotpoints.com
+riotsports.com
 riowine.com
 ripic.xyz
 rippletek.com
@@ -92325,6 +92342,7 @@ songker.com
 songlei.net
 songlicnc.com
 songmaogroup.com
+songofnunu.com
 songqinnet.com
 songshanlab.com
 songshitang.com
@@ -96794,6 +96812,7 @@ teambition.com
 teambition.io
 teambition.net
 teambitionapis.com
+teamfighttactics.com
 teamminus.com
 teamneedforspeed.com
 teamshub.com
@@ -96944,6 +96963,7 @@ tellingtech.com
 telllove520.com
 tellmachgd.com
 tellmewhygame.com
+tellstones.com
 telnet404.com
 telongzn.com
 telpo.com
@@ -97618,6 +97638,7 @@ thekunlunjingan.com
 thelalu.com
 thelarkcloud.com
 thelegendarystarfy.com
+themageseeker.com
 themarvelexperiencetour.com
 themebetter.com
 themediumtx.org
@@ -102048,6 +102069,7 @@ valid.origin-apple.com.akadns.net
 valinbl.com
 valinresources.com
 valogin.com
+valorantesports.com
 valuablety.com
 valuablexmail.com
 value500.com
@@ -105872,6 +105894,7 @@ wildfire.work
 wildfirechat.net
 wildgun.net
 wildhorde.com
+wildriftesports.com
 wildto.com
 wildwind.com
 wildwindpharm.com
