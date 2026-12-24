@@ -116,7 +116,6 @@ dssott.com
 dtci.co
 dtci.technology
 edgedatg.com
-espn.api.edge.bamgrid.com
 espn.co.uk
 espn.com
 espn.hb.omtrdc.net
@@ -145,7 +144,6 @@ huloo.cc
 huloo.tv
 hulu.com
 hulu.jp
-hulu.playback.edge.bamgrid.com
 hulu.tv
 hulu.us
 huluaction.com

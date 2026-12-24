@@ -24,9 +24,7 @@ st.dl.eccdnx.com
 st.dl.pinyuncloud.com
 steamchina.com
 steampowered.com.8686c.com
-steamserver.net
 steamstatic.com.8686c.com
-steamusercontent.com
 supermariobros.com.cn
 supersmashbros.cn
 supersmashbros.com.cn

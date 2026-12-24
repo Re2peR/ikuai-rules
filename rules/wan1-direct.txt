@@ -841,6 +841,10 @@ dg-meta.video.google.com
 dg3yy.com
 dgj055.icu
 dht.bt251.com
+dht.ftorrent.com
+dht.libtorrent.org
+dht.transmissionbt.com
+dht.wifi.pps.univ-paris-diderot.fr
 dhub.kubesre.xyz
 diandaojia.net
 dingdingzn.com
@@ -1542,7 +1546,10 @@ riot-client.secure.dyn.riotcdn.net
 ritoplus.secure.dyn.riotcdn.net
 rkgamingstore.com
 router.asus.com
+router.bittorrent.com
+router.bt.ouinet.work
 router.ctc
+router.utorrent.com
 routerlogin.com
 royqh.net
 rsfcxq.com
@@ -1637,7 +1644,6 @@ steampipe.akamaized.net
 steampowered.com.8686c.com
 steamserver.net
 steamstatic.com.8686c.com
-steamusercontent.com
 stkfanli.com
 su-data.com
 sufe.me

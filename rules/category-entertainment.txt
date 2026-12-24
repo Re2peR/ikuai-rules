@@ -105,7 +105,6 @@ ao3.org
 aod-ssl.itunes.apple.com
 aod.itunes.apple.com
 apexlegends.com
-api.viu.now.com
 apl-hamivideo.cdn.hinet.net
 appget.com
 apple-itunes.cn
@@ -587,7 +586,6 @@ epicgames.dev
 epicgamescdn.com
 eroge-road.com
 escapefromtarkov.com
-espn.api.edge.bamgrid.com
 espn.co.uk
 espn.com
 espn.hb.omtrdc.net
@@ -793,9 +791,7 @@ hikosen.co.jp
 historyofdota.com
 historyofdota.net
 historyofdota.org
-hls-amt.itunes.apple.com
 hls-hamivideo.cdn.hinet.net
-hls.itunes.apple.com
 hobbigame.com
 homebox.com
 homeboxoffice.com
@@ -818,7 +814,6 @@ huloo.cc
 huloo.tv
 hulu.com
 hulu.jp
-hulu.playback.edge.bamgrid.com
 hulu.tv
 hulu.us
 huluaction.com
@@ -1516,7 +1511,6 @@ rsg.ms
 rsg.sc
 rstatic.net
 rtbcdn.ru
-rtm.tnt-ea.com
 ruinedking.com
 rutube.ru
 rutube.sport
@@ -1615,7 +1609,6 @@ spyjinx.com
 spyrothedragon.com
 sqool.net
 squadbusters.com
-ssl-lvlt.cdn.ea.com
 ssx3.com
 st.dl.bscstorage.net
 st.dl.eccdnx.com
@@ -1795,7 +1788,6 @@ ttoverseaus.net
 ttvnw.net
 ttwstatic.com
 tv.apple.com
-tv.applemusic.com
 tvcastlive-hamivideo.cdn.hinet.net
 tver.co.jp
 tver.jp
@@ -1853,7 +1845,6 @@ uo.com
 uoherald.com
 uplay.com
 upp.itunes.apple.com
-uts-api.itunes.apple.com
 uxzw.club
 valorantesports.com
 valve.net
