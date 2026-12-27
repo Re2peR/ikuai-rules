@@ -11624,6 +11624,7 @@ annhe.net
 anniekids.net
 annil.com
 annto.com
+anntw.com
 annuoxun.com
 anoah.com
 anobii.com
@@ -12969,6 +12970,7 @@ asiasociety.org
 asiasymbol.com
 asiatelco.com
 asiatic.online
+asiatimes.com
 asiayun.com
 asiet.net
 asifadeaway.com
@@ -18607,6 +18609,7 @@ bundor.com
 bundpic.com
 bundsummit.org
 bungba.com
+bunshun.jp
 bunze.com
 buread.com
 burgud.com
@@ -18638,6 +18641,7 @@ business-humanrights.org
 business.page
 businessconnectchina.com
 businessinsider.com
+businessinsider.jp
 businesstoday.com.tw
 busionline.com
 busituzi.com
@@ -20643,6 +20647,7 @@ cdnok.com
 cdnoutcheck.com
 cdnpe.com
 cdnqttdispatcher01.com
+cdns.com.tw
 cdnst.net
 cdnsvc.com
 cdntip.com
@@ -21990,6 +21995,8 @@ chi2ko.com
 chi588.com
 chi86.com
 chianbaohan.com
+chiangraitimes.com
+chibanippo.co.jp
 chibanting.com
 chichuang.com
 chickfrp.com
@@ -23567,6 +23574,7 @@ chuchur.com
 chufaba.me
 chufw.com
 chuge8.com
+chugoku-np.co.jp
 chugou360.com
 chuguansmart.com
 chuguo.tech
@@ -25014,6 +25022,7 @@ cnerlang.com
 cnetea.net
 cnetec.com
 cnetsec.com
+cnews.com.tw
 cnexp.net
 cnexpo.com
 cnexps.com
@@ -30244,6 +30253,7 @@ dialga.com
 dialogflow.com
 dialogue32.com
 dialoguechinefrance.com
+diamond.jp
 diamondfavour.net
 diamondfsd.com
 dian-ai.com
@@ -41201,6 +41211,7 @@ globalimporter.net
 globalizex.com
 globaljihad.net
 globalnevs.com
+globalnewstv.com.tw
 globalpingbao.com
 globalrescue.net
 globalscanner.com
@@ -43140,6 +43151,7 @@ gumpmall.com
 gumroad.com
 gumtree.sg
 gundambattle.com
+gunosy.com
 gunsamerica.com
 gunshitech.com
 gunsuo.com
@@ -49677,6 +49689,7 @@ hojemacau.com.mo
 hojonn.com
 hok5v5.com
 hokai.com
+hokkaido-np.co.jp
 hokparts.com
 hola.com
 hola.org
@@ -52934,6 +52947,7 @@ i-m.dev
 i-manji.com
 i-markit.com
 i-md.com
+i-meihua.com
 i-miguo.com
 i-mobile.co.jp
 i-mock.com
@@ -56459,6 +56473,7 @@ izumicn.com
 izywang.com
 izyz.org
 izz.cc
+j-cast.com
 j-dun.com
 j-gsexpress.com
 j-h-k.com
@@ -56634,6 +56649,7 @@ jbjdgroup.com
 jblogistics.com
 jbote.com
 jbpmhk.com
+jbpress.ismedia.jp
 jbpzs.com
 jbryun.com
 jbs-kj.com
@@ -61322,6 +61338,7 @@ kan.cc
 kan0512.com
 kan3721.com
 kanald.com.tr
+kanaloco.jp
 kanbaobei.com
 kanbing.net
 kanbox.com
@@ -62543,6 +62560,7 @@ koalaremit.com
 koalasolo.com
 koba8.com
 kobbeatssbydredk.com
+kobe-np.co.jp
 kobelco-zh.com
 kobo.com
 kobobooks.com
@@ -63451,6 +63469,7 @@ kylinpet.com
 kylpharm.com
 kymjs.com
 kyo.hk
+kyoto-np.co.jp
 kyppt.com
 kyslb.com
 kysnxt.com
@@ -68283,6 +68302,7 @@ maimiaotech.com
 main-ecnpaper-economist.content.pugpig.com
 maindown4399.com
 maine1688.com
+mainichi.jp
 mainlandip.com
 mainlandmed.com
 mainshe.com
@@ -73637,7 +73657,9 @@ newrathon.com
 newrizon.com
 news-cdn.site
 news.ebc.net.tw
+news.livedoor.com
 news.mt.co.kr
+news.ntv.co.jp
 news.seehua.com
 news.tvbs.com.tw
 news.ycombinator.com
@@ -73647,6 +73669,7 @@ news18a.com
 newsancai.com
 newsblur.com
 newscctv.net
+newsdig.tbs.co.jp
 newseasoft.com
 newsfeed.com
 newsgd.com
@@ -73667,6 +73690,7 @@ newsmy-car.com
 newsmy.com
 newsmyshop.com
 newsn.net
+newspicks.com
 newspluse.com
 newssc.net
 newssc.org
@@ -73964,6 +73988,7 @@ niexiaotao.com
 nieyou.com
 nifdc.com
 nifengz.com
+nifty.com
 nightanddaythegame.com
 nightcity.pub
 nightmare.press
@@ -74259,6 +74284,7 @@ nipic.com
 nipponcore.com
 nirsoft.net
 nischina.org
+nishinippon.co.jp
 nishuoa.com
 nissmi.com
 nitaitag.com
@@ -76311,6 +76337,7 @@ okhqb.com
 okidc.com
 okideaad.com
 okii.com
+okinawatimes.co.jp
 okjc.one
 okjike.com
 okjk.co
@@ -78794,6 +78821,7 @@ pintuanya.com
 pintuju.com
 pintuxiu.net
 pinuc.com
+pinview.com.tw
 pinwaiyi.com
 pinweiqifu.com
 pinxianghui.com
@@ -79604,6 +79632,7 @@ presenceall.com
 presentation.new
 presentationzen.com
 president.ir
+president.jp
 presidentlee.tw
 pressmine.com
 prestige-av.com
@@ -90196,6 +90225,7 @@ slotph.vip
 slovakia-visacenter.com
 slovenia-visacenter.com
 slowdark.com
+slownews.com
 slpi1.com
 slpm.net
 slpmg.com
@@ -90275,6 +90305,7 @@ smartmad.com
 smartmapx.com
 smartmidea.net
 smartmore.com
+smartnews.com
 smartoct.com
 smartont.net
 smartpigai.com
@@ -94555,6 +94586,7 @@ taiwanhot.net
 taiwanjustice.net
 taiwanncf.org.tw
 taiwannews.com.tw
+taiwantimes.com.tw
 taiwantoday.tw
 taiwantt.org.tw
 taiwanwii.com
@@ -94921,6 +94953,7 @@ targetportion.com
 tarisland-zh.com
 tarkov.com
 taro.zone
+taronews.tw
 tarotchina.net
 tarr.uspto.gov
 tarsier-infra.com
@@ -96010,7 +96043,10 @@ th.bing.com
 th21333.com
 th99.com
 thaicn.com
+thaiexaminer.com
 thailycare.com
+thaipbsworld.com
+thaipublica.org
 thaivor.com
 thaiyellowpagesusa.com
 thakjsbyy.com
@@ -97419,6 +97455,7 @@ tokenplus.app
 tokenrhythm.studio
 tokensky.net
 tokimekiclub.org
+tokyo-np.co.jp
 tokyo-porn-tube.com
 tokyocn.com
 tokyodisneyresort.jp
@@ -99012,6 +99049,7 @@ tx5d.com
 txbanche.com
 txbapp.com
 txbimg.com
+txbiz.tv-tokyo.co.jp
 txbond.com
 txbyod.com
 txcap.com
@@ -106025,6 +106063,7 @@ www.websnapr.com
 www.xicons.org
 www.zensur.freerk.com
 www100789.com
+www3.nhk.or.jp
 www9912.com
 wwwapple.com
 wwwapple.net
@@ -113398,6 +113437,7 @@ yomiko.cloud
 yomiko.club
 yomiko.fun
 yomiko.tech
+yomiuri.co.jp
 yomob.com
 yomocode.com
 yomuzu.com
