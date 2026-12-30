@@ -57,7 +57,10 @@ activision.com
 activisionblizzard.com
 activisionblizzardmedia.com
 adeventtracker.spotify.com
+ads-api.tiktok.com
 ads-pixiv.net
+ads-sg.tiktok.com
+ads.tiktok.com
 ads.youtube.com
 adstudio-assets.scdn.co
 adventuresbydisney.com
@@ -95,6 +98,7 @@ amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api.music.apple.com
 amp-api.podcasts.apple.com
+analytics-sg.tiktok.com
 analytics.tiktok.com
 angelbeats.jp
 anigema.jp
@@ -309,6 +313,7 @@ d1fijc56o1fzod.cloudfront.net
 d1g1f25tn8m2e6.cloudfront.net
 d1k2us671qcoau.cloudfront.net
 d1m7jfoe9zdc1j.cloudfront.net
+d1mgq2hv32qvw2.cloudfront.net
 d1mhjrowxxagfy.cloudfront.net
 d1ndex63qxojbr.cloudfront.net
 d1nu566dreq9vj.cloudfront.net
@@ -1624,6 +1629,7 @@ starfox.com
 stargazer-games.com
 starott.com
 starplus.com
+starrails.com
 start.ru
 starwars.com
 starwarsbattlefront.com
@@ -1683,6 +1689,8 @@ streamingaudio.itunes.apple.com
 streamingdisney.net
 su.itunes.apple.com
 subscene.com
+suno.ai
+suno.com
 supercell.com
 supercell.helpshift.com
 supercell.net

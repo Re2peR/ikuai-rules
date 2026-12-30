@@ -9,6 +9,7 @@ acheterdesfollowersinstagram.com
 acheterfollowersinstagram.com
 adblogger.vk.com
 adblogger.vk.ru
+ads-api.twitter.com
 ads-twitter.com
 ads.vk.com
 ads.vk.ru
@@ -16,6 +17,7 @@ adv.vk.com
 adv.vk.ru
 advancediddetection.com
 advk.vk.ru
+alive.bar
 analytics.facebook.com
 analytics.vk.com
 analytics.vk.ru
@@ -576,6 +578,7 @@ twttr.net
 twvid.com
 userapi.com
 userapi.ru
+utopia.cool
 viewpointsfromfacebook.com
 vine.co
 vk-analytics.ru

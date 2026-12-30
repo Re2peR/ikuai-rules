@@ -9369,10 +9369,13 @@ adquan.com
 adrkwai.com
 ads-api-o.api.leiniao.com
 ads-api-t.my7v.com
+ads-api.tiktok.com
+ads-api.twitter.com
 ads-gate.wildberries.ru
 ads-media.wildberries.ru
 ads-o.res.leiniao.com
 ads-pixiv.net
+ads-sg.tiktok.com
 ads-twitter.com
 ads-union.jd.com
 ads-uo.api.leiniao.com
@@ -9382,6 +9385,7 @@ ads.music.126.net
 ads.service.kugou.com
 ads.sina.com
 ads.sohu.com
+ads.tiktok.com
 ads.uc.cn
 ads.union.jd.com
 ads.unitychina.cn
@@ -11161,6 +11165,10 @@ allptt.com
 allrace.com
 allred.vip
 allsafeip.com
+allsaints.group
+allsaints.site
+allsaints.tv
+allsaintsm.com
 allsaintsmusic.com
 allschool.com
 allschoolcdn.com
@@ -11395,6 +11403,7 @@ analyscloud1.com
 analysysdata.com
 analytics-adv.ozon.ru
 analytics-alv.google.com
+analytics-sg.tiktok.com
 analytics-stage.wildberries.ru
 analytics.163.com
 analytics.facebook.com
@@ -12543,6 +12552,7 @@ applezh.com
 applezhang.com
 applf.com
 applfe.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applle.com
@@ -13013,6 +13023,9 @@ aso100.com
 aso114.com
 aso120.com
 asoasm.com
+asofme.com
+asofone.com
+asofone.xyz
 asosde.com
 asosoaiid.com
 asp-cc.com
@@ -13769,6 +13782,7 @@ azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn
 azurecr.cn
+azurecr.io
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -14059,6 +14073,7 @@ baiduwebgame.com
 baiduxiaodai.com
 baiduxiaoshuo.com
 baiduyangguang.org
+baiduyijian.com
 baiduyun.com
 baiduyun.wiki
 baiduyuncdn.com
@@ -20383,6 +20398,7 @@ cddq120.com
 cddscj.com
 cddsgk.com
 cddwlkj.com
+cddyjy.com
 cdeaa.com
 cdedu.com
 cdef.org
@@ -21191,6 +21207,7 @@ cgreentown.com
 cgris.net
 cgrpark.com
 cgrzzl.com
+cgsan.com
 cgsec.com
 cgsfusion.com
 cgsoft.net
@@ -28149,6 +28166,7 @@ cyrx.com
 cys.world
 cysq.com
 cystool.com
+cysuo.com
 cyswkj.com
 cyswxa.com
 cysy-cn.com
@@ -28361,6 +28379,7 @@ d1k2us671qcoau.cloudfront.net
 d1ld.com
 d1lx.com
 d1m7jfoe9zdc1j.cloudfront.net
+d1mgq2hv32qvw2.cloudfront.net
 d1mgroup.com
 d1mhjrowxxagfy.cloudfront.net
 d1miao.com
@@ -29345,7 +29364,6 @@ dc-o.api.leiniao.com
 dc-t.api.leiniao.com
 dc-uo.api.leiniao.com
 dc-ut.api.leiniao.com
-dc.applicationinsights.azure.com
 dc.letv.com
 dc.services.visualstudio.com
 dc0792.com
@@ -31757,6 +31775,7 @@ doubaninfo.com
 doubanio.com
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 doubaozhidao.com
@@ -54718,7 +54737,6 @@ in-tencentclb.cloud
 in-tencentclb.com
 in-tencentclb.net
 in-tencentclb.work
-in.applicationinsights.azure.com
 in001.com
 in66.com
 in800.com
@@ -55101,6 +55119,7 @@ inswindow.com
 insxz.com
 insytone.com
 int-agri.com
+int-azure-api.net
 int2018.com
 int800.com
 intaek.com
@@ -61651,6 +61670,7 @@ kdcloud.com
 kdclub.net
 kdcnu.com
 kdf.ink
+kdgalaxy.com
 kdgcsoft.com
 kdhaf.com
 kdhj-edu.net
@@ -66011,7 +66031,6 @@ livanauto.com
 live-helps.com
 live-video.net
 live-voip.com
-live.applicationinsights.azure.com
 live.com
 live.com.au
 live.eu
@@ -80848,6 +80867,7 @@ qianwa.com
 qianwanku.com
 qianwen.com
 qianwenai.com
+qianwenaiapi.com
 qianxiangbank.com
 qianxibj.net
 qianximiye.com
@@ -95597,6 +95617,7 @@ tencentcloudga030.net
 tencentcloudipv6.com
 tencentcloudlab.com
 tencentcloudlive.com
+tencentcloudmaas.com
 tencentcloudmarket.com
 tencentcloudmq.com
 tencentcloudns.com
@@ -100332,6 +100353,7 @@ utofairy.com
 utogame.com
 utoken.umeng.com
 utoper.com
+utopia.cool
 utopianpal.com
 utourworld.com
 utovr.com
@@ -104481,6 +104503,7 @@ windin.com
 windmsn.com
 windoor168.com
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
