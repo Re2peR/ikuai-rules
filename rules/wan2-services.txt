@@ -9402,6 +9402,7 @@ ads8.com
 adsalecdn.com
 adsalecprj.com
 adsame.com
+adsbygoogle.com
 adscdn.baidu.com
 adsclick.qq.com
 adscs.com
@@ -17655,6 +17656,7 @@ blzmedia-a.akamaihd.net
 blznav.akamaized.net
 blzpw.net
 blzsjx.com
+blzstatic.com
 bm-inv.com
 bm-mc.com
 bm001.com
